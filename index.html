@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بورتفوليو رايه العمري</title>
+<meta name="description" content="رايه العمري: محللة بيانات ومطوّرة ويب ومصممة من ظفار، سلطنة عُمان. مشاريع البيانات والمواقع والهويات البصرية.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Tajawal:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--red:#5e0505;--deep:#2d0203;--paper:#faf7f5;--sage:#c8d7d2;--copper:#e0a684;--ink:#2a1414;--soft:#654c4a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+html[lang=ar] body [lang=en],html[lang=en] body [lang=ar]{display:none}
+section,footer{padding:clamp(56px,8vw,112px) max(5vw,18px,calc((100vw - 1240px)/2))}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}img,svg{display:block;max-width:100%}
+h2{font-size:clamp(32px,4.4vw,52px);line-height:1.2;font-weight:800;text-wrap:balance}
+h3{font-size:22px;line-height:1.4;font-weight:700}
+html[lang=en] h1,html[lang=en] h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05}
+.lead{max-width:62ch;margin-top:14px;font-size:19px}
+.red{background:var(--red);color:#fff}.deep{background:var(--deep);color:#fff}.sage{background:var(--sage)}
+a{color:inherit;text-underline-offset:5px}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:6px 26px;border-radius:6px;text-decoration:none;font-weight:700;background:#fff;color:var(--red)}
+.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80}
+.shot{border:0;padding:0;background:none;display:block;width:100%;overflow:hidden;border-radius:6px}
+.shot img{width:100%;transition:transform .4s}.shot:hover img{transform:scale(1.025)}
+#bar{position:fixed;inset:0 0 auto;height:4px;z-index:9;background:var(--copper);transform:scaleX(var(--p,0));transform-origin:right}html[lang=en] #bar{transform-origin:left}
+h2 span{background:linear-gradient(var(--hl,#e9b99c),var(--hl,#e9b99c)) no-repeat 100% 88%/100% .26em;transition:background-size 1s .15s cubic-bezier(.3,.8,.3,1);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html[lang=en] h2 span{background-position:0 90%}
+.red h2,.deep h2,.watan h2,footer h2{--hl:#a8391c}.sage h2{--hl:#fff}
+.pre h2 span,h2.pre span{background-size:0 .26em}
+.mv{transition:transform .8s cubic-bezier(.2,.8,.25,1.08) var(--w,0s),opacity .6s var(--w,0s)}
+.mv.pre{transform:translateY(64px) scale(.93);opacity:.2}
+.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px #0004}.btn.line:hover{box-shadow:inset 0 0 0 1.5px #fff}
+nav a{position:relative}nav a::after{content:"";position:absolute;inset:auto 12px 5px;height:2px;background:var(--copper);transform:scaleX(0);transition:transform .3s}nav a:hover::after,nav a.on::after{transform:none}
+.shot,.win{transition:transform .25s ease-out,box-shadow .3s}.shot:hover,.win:hover{box-shadow:0 22px 44px #1a000066}
+.logos img:hover{animation:hop .6s}@keyframes hop{40%{transform:translateY(-14px) scale(1.06)}70%{transform:translateY(4px)}}
+.path li{transition:background .3s,padding .3s}.path li:hover{background:#f1e6e1;padding-inline:18px}
+.flow li{animation:pass 5.6s infinite}.flow li:nth-child(2){animation-delay:1.1s}.flow li:nth-child(3){animation-delay:2.2s}.flow li:nth-child(4){animation-delay:3.3s}
+@keyframes pass{0%,26%,100%{transform:none;box-shadow:none}10%{transform:translateY(-10px);box-shadow:0 14px 24px #2d020355}}
+.bar i{transition:width 1.4s .3s cubic-bezier(.2,.8,.2,1)}.pre .bar i,.bar.pre i{width:0!important}
+#yard .t{animation:trolley 7s ease-in-out infinite alternate}#yard .h{animation:hook 7s ease-in-out infinite alternate}
+@keyframes trolley{0%,30%{transform:translateX(8px)}70%,100%{transform:translateX(408px)}}
+@keyframes hook{0%,8%{transform:translateY(102px)}30%,70%{transform:translateY(-20px)}92%,100%{transform:translateY(26px)}}
+#yard .c{animation:drift 26s linear infinite alternate}@keyframes drift{to{transform:translateX(220px)}}
+#yard .s{transition:transform .9s cubic-bezier(.3,1.2,.5,1) var(--w)}.pre #yard .s,.pre .s{transform:translateY(-420px)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body><div id="bar"></div>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--red);color:#fff;display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding:10px max(5vw,18px,calc((100vw - 1240px)/2))}
+header img{height:30px}nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-inline-start:auto}
+nav a{flex:none;text-decoration:none;padding:9px 12px;font-weight:500;border-radius:6px}nav a:hover{background:#ffffff1c}
+#lang{min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid #ffffff80;background:none;font-weight:700}
+@media(max-width:860px){nav{order:3;width:100%;margin:0 -12px}#lang{margin-inline-start:auto}}
+.hero{color:#fff;padding-block:clamp(28px,4vw,56px) clamp(56px,7vw,96px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center;background:radial-gradient(90% 120% at 12% 100%,#3a0303,transparent 65%),radial-gradient(70% 90% at 100% 0,#7a0c0a,transparent 70%),var(--red)}
+h1{font-size:clamp(48px,7.4vw,96px);line-height:1.1;font-weight:800}
+.role{font-size:clamp(21px,2.3vw,28px);font-weight:700;color:var(--copper);margin-top:10px;line-height:1.5}
+.hero .lead{max-width:46ch}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.wall{position:relative;aspect-ratio:1/.92}
+.wall i{position:absolute;transition:translate .5s ease-out;translate:calc(var(--mx,0)*var(--k)*1px) calc(var(--my,0)*var(--k)*1px)}
+.wall img{width:100%;border-radius:5px;box-shadow:0 18px 40px #1a000099;animation:deal .9s cubic-bezier(.2,.9,.3,1.15) var(--d) backwards,bob var(--t) ease-in-out calc(var(--d) + .9s) infinite alternate}
+@keyframes deal{from{opacity:0;transform:translateY(120px) rotate(18deg) scale(.7)}}
+@keyframes bob{to{transform:translateY(-14px) rotate(1.4deg)}}
+.hero h1,.hero .role,.hero .lead,.acts{animation:in .8s cubic-bezier(.2,.8,.2,1) backwards}.hero .role{animation-delay:.12s}.hero .lead{animation-delay:.22s}.acts{animation-delay:.32s}
+@keyframes in{from{opacity:0;transform:translateY(34px)}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.wall{max-width:560px;width:100%;margin-inline:auto}}
+</style>
+<header><a href="#top" aria-label="RAYA"><img src="img/raya.png" alt="RAYA" width="84" height="30"></a>
+<nav><a href="#data"><span lang="ar">البيانات</span><span lang="en">Data</span></a><a href="#web"><span lang="ar">المواقع</span><span lang="en">Websites</span></a><a href="#design"><span lang="ar">التصاميم</span><span lang="en">Design</span></a><a href="#journey"><span lang="ar">رحلتي</span><span lang="en">Journey</span></a><a href="#skills"><span lang="ar">المهارات</span><span lang="en">Skills</span></a><a href="#contact"><span lang="ar">تواصل</span><span lang="en">Contact</span></a></nav>
+<button id="lang" type="button"><span lang="ar" dir="ltr">English</span><span lang="en" dir="rtl">العربية</span></button></header>
+
+<section class="hero" id="top"><div>
+<h1><span lang="ar">رايه العمري</span><span lang="en">Raya Al Amri</span></h1>
+<p class="role"><span lang="ar">محللة بيانات، ومطوّرة ويب، ومصممة</span><span lang="en">Data analyst, web developer and designer</span></p>
+<p class="lead"><span lang="ar">خريجة نظم معلومات من ظفار. أبني لوحات بيانات يعتمد عليها فريق العمل، ومواقع وأنظمة سهلة الاستخدام، وهويات بصرية تصل إلى الناس.</span><span lang="en">Information Systems graduate from Dhofar. I build dashboards that teams rely on, websites and systems that are easy to use, and visual identities that reach people.</span></p>
+<div class="acts"><a class="btn" href="#data"><span lang="ar">شاهد أعمالي</span><span lang="en">See my work</span></a><a class="btn line" href="#contact"><span lang="ar">تواصل معي</span><span lang="en">Contact me</span></a></div></div>
+<div class="wall" aria-hidden="true">
+<i style="width:78%;left:0;top:15%;rotate:-3deg;--k:14;--d:0.00s;--t:3.40s"><img src="img/opening.jpg" alt=""></i>
+<i style="width:33%;right:1%;top:0;rotate:4deg;--k:30;--d:0.13s;--t:3.95s"><img src="img/zad.jpg" alt=""></i>
+<i style="width:30%;left:4%;bottom:0;rotate:3deg;--k:38;--d:0.26s;--t:4.50s"><img src="img/report.jpg" alt=""></i>
+<i style="width:29%;right:7%;bottom:0;rotate:-4deg;--k:46;--d:0.39s;--t:5.05s"><img src="img/treasure.jpg" alt=""></i>
+<i style="width:26%;left:37%;bottom:4%;rotate:-2deg;--k:22;--d:0.52s;--t:5.60s"><img src="img/gate.jpg" alt=""></i>
+</div></section>
+
+<style>
+.nums{background:var(--deep);color:#fff;padding-block:34px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.nums b{display:block;font-size:clamp(38px,5vw,60px);line-height:1.1;font-weight:800;color:var(--copper)}.nums p{line-height:1.5}
+@media(max-width:700px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="nums">
+<p><b>3.94</b><span lang="ar">معدلي في نظم المعلومات، وقائمة العميد</span><span lang="en">GPA in Information Systems, Dean’s Honor List</span></p>
+<p><b>+600</b><span lang="ar">ساعة تدريب مكثف في تطوير الويب</span><span lang="en">hours of intensive web development training</span></p>
+<p><b>51</b><span lang="ar">متدربًا في معسكر Power BI الذي قدّمته</span><span lang="en">trainees in the Power BI bootcamp I taught</span></p>
+<p><b>10</b><span lang="ar">شعارات من تصميمي في هذا المعرض</span><span lang="en">logos of mine in this portfolio</span></p>
+</section>
+
+<style>
+.yard{margin-top:36px;background:#e9f0ed;border-radius:8px;overflow:hidden}.yard svg{width:100%;height:auto;direction:ltr}
+.cap{font-size:14px;color:#3f4f4a;margin-top:8px}
+.port{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px 56px;margin-top:34px}
+.port h3{font-size:28px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.flow li{background:var(--red);color:#fff;padding:18px 18px 20px;line-height:1.55;font-size:16px}
+.flow li:first-child{border-start-start-radius:8px;border-end-start-radius:8px}.flow li:last-child{background:#8a1a12;border-start-end-radius:8px;border-end-end-radius:8px}
+.flow b{display:block;font-size:19px;margin-bottom:4px}
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin-top:48px}
+.proj li{border-top:2px solid #2a14142e;padding:22px 0 26px}.proj small{display:block;font-size:15px;color:#3f4f4a;margin-top:6px}
+@media(max-width:860px){.port,.proj{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.flow li{border-radius:0!important}}
+</style>
+<section class="sage" id="data">
+<h2><span lang="ar">بيانات تخدم التشغيل والإدارة</span><span lang="en">Data for operations and management</span></h2>
+<p class="lead"><span lang="ar">أهتم بالموانئ والمناطق الحرة وحركة التجارة، وأقرب مشاريعي إليها لوحة ساحة الحاويات في ميناء صلالة.</span><span lang="en">I’m drawn to ports, free zones and trade. My closest project to that world is the container yard dashboard at the Port of Salalah.</span></p>
+<div class="yard"><svg id="yard" viewBox="0 0 1240 400" role="img" aria-label="Container yard illustration"></svg></div>
+<p class="cap"><span lang="ar">رسم توضيحي، ولا يمثل بيانات الميناء.</span><span lang="en">Illustration only. It does not show port data.</span></p>
+<div class="port"><div><h3><span lang="ar">لوحة ساحة الحاويات</span><span lang="en">Container yard dashboard</span></h3>
+<p><span lang="ar">تجيب عن سؤال يومي: أين المساحة المتاحة، وأي الحاويات طال بقاؤها؟ صممتها للإدارة وفريق العمليات معًا.</span><span lang="en">It answers a daily question: where is there space, and which containers have stayed too long? Designed for both management and the operations team.</span></p></div>
+<ol class="flow"><li><b><span lang="ar">المصدر</span><span lang="en">Source</span></b><span lang="ar">بيانات الحاويات من نظام المحطة</span><span lang="en">Container data from the terminal system</span></li><li><b>Python</b><span lang="ar">سحب يومي آلي بلا عمل يدوي</span><span lang="en">Automatic daily pull, no manual work</span></li><li><b><span lang="ar">الأرشيف</span><span lang="en">Archive</span></b><span lang="ar">سجل تاريخي منظم للمقارنة</span><span lang="en">A structured history to compare against</span></li><li><b>Power BI</b><span lang="ar">7 صفحات: السعة والتكديس ومدة البقاء والمخاطر</span><span lang="en">7 pages: capacity, stacking, dwell time and risk</span></li></ol></div>
+<ul class="proj">
+<li><h3><span lang="ar">تقرير أداء السفن</span><span lang="en">Vessel performance report</span></h3><p><span lang="ar">4 صفحات للإدارة تتابع التغير أسبوعيًا وشهريًا، على نموذج بيانات نجمي ومقاييس DAX.</span><span lang="en">Four management pages tracking weekly and monthly change, on a star schema with DAX measures.</span></p><small>Power BI, DAX</small></li>
+<li><h3><span lang="ar">منصة «دعم» ولوحة المدير المالي</span><span lang="en">Daam platform and CFO dashboard</span></h3><p><span lang="ar">منصة لطلبات الخدمة بين الأقسام في نماء لخدمات ظفار، ولوحة لمؤشرات الأداء المالي.</span><span lang="en">An internal service-request platform at Nama Dhofar Services, and a dashboard of financial KPIs.</span></p><small><span lang="ar">تطبيقات ويب</span><span lang="en">Web applications</span></small></li>
+<li><h3><span lang="ar">المطابقة البنكية وأرشفة السندات</span><span lang="en">Bank reconciliation and voucher archive</span></h3><p><span lang="ar">نظام يطابق سجلات البنك مع الدفاتر آليًا، وآخر يؤرشف السندات المالية ويقرأها ضوئيًا، بصلاحيات لكل مستخدم.</span><span lang="en">One system matches bank and ledger records automatically. The other archives and scans financial vouchers. Both use role-based access.</span></p><small>FastAPI, PostgreSQL, React</small></li>
+</ul></section>
+
+<style>
+.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:40px}
+.win{background:#e7dedb;border-radius:8px;padding:0 8px 8px;box-shadow:0 14px 34px #2d020326}
+.win p{direction:ltr;font-size:14px;line-height:36px;padding-inline:8px;color:var(--soft)}.win img{width:100%;aspect-ratio:1.2;object-fit:cover;object-position:top;border-radius:4px}
+.sites h3{margin-top:20px}.sites a{font-weight:700;color:var(--red);display:inline-block;padding-block:8px}
+.more{border-top:2px solid #2a141422;margin-top:44px;padding-top:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 40px;align-items:center}
+@media(max-width:700px){.sites,.more{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="web"><h2><span lang="ar">مواقع يمكنك تجربتها الآن</span><span lang="en">Websites you can try now</span></h2>
+<div class="sites">
+<div><a class="win" style="display:block;padding:0 8px 8px;text-decoration:none" href="https://mirbat.onrender.com/" aria-label="mirbat.onrender.com"><p>mirbat.onrender.com</p><img src="img/site-mirbat.jpg" alt="الصفحة الرئيسية لموقع اللجنة الشبابية بولاية مرباط"></a><h3><span lang="ar">موقع اللجنة الشبابية بولاية مرباط</span><span lang="en">Mirbat Youth Committee website</span></h3><p><span lang="ar">يعرّف باللجنة ولجانها المتخصصة ومبادراتها.</span><span lang="en">Introduces the committee, its teams and its initiatives.</span></p><a href="https://mirbat.onrender.com/"><span lang="ar">زيارة الموقع</span><span lang="en">Visit the site</span></a></div>
+<div><a class="win" style="display:block;padding:0 8px 8px;text-decoration:none" href="https://qr-vzvx.onrender.com/" aria-label="qr-vzvx.onrender.com"><p>qr-vzvx.onrender.com</p><img src="img/site-qr.jpg" alt="واجهة أداة توليد رموز QR والباركود"></a><h3><span lang="ar">مولّد الباركود ورموز QR</span><span lang="en">Barcode and QR generator</span></h3><p><span lang="ar">أداة عربية تنشئ الرموز للروابط والشبكات وبطاقات التعريف، بألوان وأحجام مختلفة.</span><span lang="en">An Arabic tool that makes codes for links, Wi-Fi and contact cards, in custom colours and sizes.</span></p><a href="https://qr-vzvx.onrender.com/"><span lang="ar">تجربة الأداة</span><span lang="en">Try the tool</span></a></div></div>
+<div class="more"><div><h3><span lang="ar">متجر RAYA لمستحضرات التجميل النباتية</span><span lang="en">RAYA plant-based cosmetics store</span></h3><p><span lang="ar">علامتي الخاصة. بنيت متجرها كاملًا بـ React وNode.js وMongoDB، من الواجهة إلى قاعدة البيانات.</span><span lang="en">My own brand. I built its full store with React, Node.js and MongoDB, from interface to database.</span></p></div><a class="btn" style="background:var(--red);color:#fff" href="https://github.com/raya19998333"><span lang="ar">مشاريعي على GitHub</span><span lang="en">My projects on GitHub</span></a></div></section>
+
+<style>
+.watan{background:#350a0e;color:#fff}.watan .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.watan .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;margin-top:44px;align-items:start}
+.stack2{display:grid;gap:18px}.pass{margin-top:clamp(48px,7vw,88px)}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+figcaption{font-size:15px;line-height:1.5;margin-top:10px;opacity:.85}
+.g6{grid-column:span 6}.g4{grid-column:span 4}
+.crop{aspect-ratio:4/5}.crop img{height:100%;object-fit:cover}
+@media(max-width:700px){.watan .top{grid-template-columns:minmax(0,1fr)}.g6,.g4{grid-column:span 12}.watan .g4.h{grid-column:span 6}}
+</style>
+<section class="watan" id="design"><div class="top"><div><h2><span lang="ar">«أصالة وطن»: هوية ملتقى كامل</span><span lang="en">Asalat Watan: identity for a whole forum</span></h2>
+<p class="lead"><span lang="ar">ملتقى مرباط الوطني، 24 إلى 27 نوفمبر 2026. بدأت من بوابة مرباط فحوّلتها إلى شعار، ثم بنيت حوله الإعلانات والدعوات والشهادات وجواز الزائر بلغة بصرية واحدة.</span><span lang="en">Mirbat National Forum, 24 to 27 November 2026. I turned Mirbat’s gate into the logo, then built the announcements, invitations, certificates and a visitor passport around it in one visual language.</span></p></div>
+<figure class=""><button class="shot" type="button" data-ar="شعار أصالة وطن" data-en="Asalat Watan logo"><img src="img/gate.jpg" alt="شعار أصالة وطن" width="900" height="900" style="height:auto"></button><figcaption><span lang="ar">شعار أصالة وطن</span><span lang="en">Asalat Watan logo</span></figcaption></figure></div>
+<div class="grid">
+<figure class="g6"><button class="shot" type="button" data-ar="إعلان الافتتاح" data-en="Opening announcement"><img src="img/opening.jpg" alt="إعلان الافتتاح" width="1500" height="948" style="height:auto"></button><figcaption><span lang="ar">إعلان الافتتاح</span><span lang="en">Opening announcement</span></figcaption></figure>
+<figure class="g6"><button class="shot" type="button" data-ar="إعلان حفل الختام" data-en="Closing ceremony announcement"><img src="img/closing.jpg" alt="إعلان حفل الختام" width="1500" height="948" style="height:auto"></button><figcaption><span lang="ar">إعلان حفل الختام</span><span lang="en">Closing ceremony announcement</span></figcaption></figure>
+<figure class="g4 h"><button class="shot crop" type="button" data-ar="إعلان فرقة عاصم للفروسية" data-en="Asim equestrian team announcement"><img src="img/riders.jpg" alt="إعلان فرقة عاصم للفروسية" width="900" height="1125" style="height:100%"></button><figcaption><span lang="ar">إعلان فرقة عاصم للفروسية</span><span lang="en">Asim equestrian team announcement</span></figcaption></figure>
+<figure class="g4 h"><button class="shot crop" type="button" data-ar="الدعوة الخاصة" data-en="Personal invitation"><img src="img/invite.jpg" alt="الدعوة الخاصة" width="900" height="1600" style="height:100%"></button><figcaption><span lang="ar">الدعوة الخاصة</span><span lang="en">Personal invitation</span></figcaption></figure>
+<div class="g4 stack2"><figure class=""><button class="shot" type="button" data-ar="شهادة شكر للرعاة" data-en="Sponsor certificate"><img src="img/cert.jpg" alt="شهادة شكر للرعاة" width="1300" height="920" style="height:auto"></button><figcaption><span lang="ar">شهادة شكر للرعاة</span><span lang="en">Sponsor certificate</span></figcaption></figure><figure class=""><button class="shot" type="button" data-ar="قالب الشهادة بالتوقيع والختم" data-en="Certificate template with signatures and stamp"><img src="img/cert2.jpg" alt="قالب الشهادة بالتوقيع والختم" width="1123" height="794" style="height:auto"></button><figcaption><span lang="ar">قالب الشهادة بالتوقيع والختم</span><span lang="en">Certificate template with signatures and stamp</span></figcaption></figure></div>
+</div>
+<div class="top pass"><div><h2><span lang="ar">جواز رحلة بين محطات الملتقى</span><span lang="en">A passport for the forum’s stations</span></h2>
+<p class="lead"><span lang="ar">جواز يحمله الزائر ويجمع ختمًا من كل محطة. وعند اكتمال 12 محطة يسلّمه لمنصة الجوائز.</span><span lang="en">A passport each visitor carries, collecting a stamp at every station. After 12 stations, they hand it in at the prize desk.</span></p></div>
+<div class="two"><figure class=""><button class="shot" type="button" data-ar="غلاف الجواز" data-en="Passport cover"><img src="img/pass-front.jpg" alt="غلاف الجواز" width="1000" height="1414" style="height:auto"></button><figcaption><span lang="ar">غلاف الجواز</span><span lang="en">Passport cover</span></figcaption></figure><figure class=""><button class="shot" type="button" data-ar="طريقة الاستخدام والرعاة" data-en="How it works, and sponsors"><img src="img/pass-back.jpg" alt="طريقة الاستخدام والرعاة" width="1000" height="1414" style="height:auto"></button><figcaption><span lang="ar">طريقة الاستخدام والرعاة</span><span lang="en">How it works, and sponsors</span></figcaption></figure></div></div></section>
+
+<style>
+.rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:20px}.four{grid-template-columns:repeat(4,minmax(0,1fr))}.sub{margin-top:44px;font-size:24px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);margin-top:72px}
+.pair>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:860px){.pair{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding-inline:18px}.rail figure{flex:0 0 72%;scroll-snap-align:center}}
+</style>
+<section><h2><span lang="ar">حملات وتصاميم للجهات</span><span lang="en">Campaigns and client design</span></h2>
+<h3 class="sub"><span lang="ar">مرباط وموسم الخريف</span><span lang="en">Mirbat and the khareef season</span></h3>
+<div class="rail">
+<figure class=""><button class="shot" type="button" data-ar="دعوة الشركات لفعاليات خريف ظفار 2026" data-en="Call for proposals, Dhofar Khareef 2026"><img src="img/khareef-call.jpg" alt="دعوة الشركات لفعاليات خريف ظفار 2026" width="900" height="1600" style="height:auto"></button><figcaption><span lang="ar">دعوة الشركات لفعاليات خريف ظفار 2026</span><span lang="en">Call for proposals, Dhofar Khareef 2026</span></figcaption></figure>
+<figure class=""><button class="shot" type="button" data-ar="ورشة أساسيات الذكاء الاصطناعي وتطوير الأفكار" data-en="AI basics and idea development workshop"><img src="img/ai-workshop.jpg" alt="ورشة أساسيات الذكاء الاصطناعي وتطوير الأفكار" width="900" height="1600" style="height:auto"></button><figcaption><span lang="ar">ورشة أساسيات الذكاء الاصطناعي وتطوير الأفكار</span><span lang="en">AI basics and idea development workshop</span></figcaption></figure>
+<figure class=""><button class="shot" type="button" data-ar="في قلب الضباب تورق الحياة" data-en="In the heart of the fog, life turns green"><img src="img/fog.jpg" alt="في قلب الضباب تورق الحياة" width="900" height="1600" style="height:auto"></button><figcaption><span lang="ar">في قلب الضباب تورق الحياة</span><span lang="en">In the heart of the fog, life turns green</span></figcaption></figure>
+</div>
+<h3 class="sub"><span lang="ar">عُمان لتربية الأحياء المائية، حيث أعمل في المبيعات والتواصل الاجتماعي</span><span lang="en">Oman Aquaculture, where I work in sales and social media</span></h3>
+<div class="rail four">
+<figure class=""><button class="shot" type="button" data-ar="كنز البحر بين يديك" data-en="The sea’s treasure in your hands"><img src="img/treasure.jpg" alt="كنز البحر بين يديك" width="900" height="1600" style="height:auto"></button><figcaption><span lang="ar">كنز البحر بين يديك</span><span lang="en">The sea’s treasure in your hands</span></figcaption></figure>
+<figure class=""><button class="shot" type="button" data-ar="طرق تقديم الصفيلح" data-en="Ways to serve abalone"><img src="img/serve.jpg" alt="طرق تقديم الصفيلح" width="900" height="1600" style="height:auto"></button><figcaption><span lang="ar">طرق تقديم الصفيلح</span><span lang="en">Ways to serve abalone</span></figcaption></figure>
+<figure class=""><button class="shot" type="button" data-ar="قائمتي لعام 2027" data-en="My 2027 list"><img src="img/list.jpg" alt="قائمتي لعام 2027" width="900" height="1600" style="height:auto"></button><figcaption><span lang="ar">قائمتي لعام 2027</span><span lang="en">My 2027 list</span></figcaption></figure>
+<figure class=""><button class="shot" type="button" data-ar="تهنئة العام الجديد" data-en="New year greeting"><img src="img/newyear.jpg" alt="تهنئة العام الجديد" width="900" height="1600" style="height:auto"></button><figcaption><span lang="ar">تهنئة العام الجديد</span><span lang="en">New year greeting</span></figcaption></figure>
+</div>
+<div class="pair"><div><figure class=""><button class="shot" type="button" data-ar="غلاف التقرير" data-en="Report cover"><img src="img/report.jpg" alt="غلاف التقرير" width="425" height="602" style="height:auto"></button><figcaption><span lang="ar">غلاف التقرير</span><span lang="en">Report cover</span></figcaption></figure><div><h3><span lang="ar">التقرير السنوي 2025</span><span lang="en">Annual Report 2025</span></h3><p><span lang="ar">صممت تقرير نماء لخدمات ظفار من التخطيط حتى آخر صفحة، بما فيه عرض البيانات المالية.</span><span lang="en">I designed the Nama Dhofar Services report from planning to the last page, including its financial data.</span></p><a style="font-weight:700;color:var(--red);display:inline-block;padding-block:8px" href="https://dhofarservices.nama.om/ar-om/Documents/AnnualReport%202025-%20AR.pdf"><span lang="ar">قراءة التقرير</span><span lang="en">Read the report</span></a></div></div>
+<div><figure class=""><button class="shot" type="button" data-ar="إعلان البرنامج" data-en="Programme poster"><img src="img/zad.jpg" alt="إعلان البرنامج" width="900" height="1200" style="height:auto"></button><figcaption><span lang="ar">إعلان البرنامج</span><span lang="en">Programme poster</span></figcaption></figure><div><h3><span lang="ar">برنامج زاد الروح</span><span lang="en">Zad Al Rooh programme</span></h3><p><span lang="ar">إعلان لبرنامج نسائي في مرباط يجمع المواد والمحاضرين والتسجيل في صفحة واحدة واضحة.</span><span lang="en">A poster for a women’s programme in Mirbat, with subjects, lecturers and registration on one clear page.</span></p></div></div></div></section>
+
+<style>
+.logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(36px,5vw,64px) clamp(24px,4vw,56px);margin-top:52px;align-items:center;justify-items:center}
+.logos img{max-height:116px;width:auto;max-width:100%}
+@media(max-width:700px){.logos{grid-template-columns:repeat(2,minmax(0,1fr))}.logos img{max-height:92px}}
+</style>
+<section class="red"><h2><span lang="ar">شعارات صممتها</span><span lang="en">Logos I designed</span></h2><div class="logos">
+<img src="img/logo-committee.png" alt="اللجنة الشبابية بولاية مرباط"><img src="img/logo-ataa.png" alt="عطاء"><img src="img/logo-yusr.png" alt="YUSR"><img src="img/logo-riwaya.png" alt="رواية"><img src="img/logo-nakhla.png" alt="شعار بالخط الكوفي المربع"><img src="img/logo-ruwat.png" alt="رواق"><img src="img/logo-home.png" alt="شعار بيت وورقة وشمس"><img src="img/logo-lamsa.png" alt="لمسة"><img src="img/logo-luban.png" alt="Luban"><img src="img/logo-sukkar.png" alt="شعار بالخط العربي"></div></section>
+
+<section style="padding-bottom:0"><h2><span lang="ar">مشاريع فازت بجوائز</span><span lang="en">Award-winning projects</span></h2><ul class="proj" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin-top:36px">
+<li><h3><span lang="ar">«دربنا»: دليل النقل العام البري في عُمان</span><span lang="en">Darbna: Oman’s public land transport guide</span></h3><p><span lang="ar">جائزة أفضل مشروع في تخصص نظم المعلومات، وجائزة أفضل ملصق على مستوى البكالوريوس.</span><span lang="en">Best Project Award in Information Systems and Best BTech Poster Award.</span></p><small style="color:var(--soft)"><span lang="ar">يوم مشاريع التخرج 2024، جامعة التقنية والعلوم التطبيقية بصلالة</span><span lang="en">Graduation Project Day 2024, UTAS Salalah</span></small></li>
+<li><h3><span lang="ar">Rewaa: مشروع بالذكاء الاصطناعي</span><span lang="en">Rewaa: an AI project</span></h3><p><span lang="ar">المركز الثالث في هاكاثون التطبيقات التوليدية العربية.</span><span lang="en">Third place at the Arabic Generative Apps Hackathon.</span></p><small style="color:var(--soft)"><span lang="ar">ديسمبر 2024</span><span lang="en">December 2024</span></small></li></ul></section>
+
+<style>
+.path{margin-top:36px}.path li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) minmax(0,1.5fr);gap:4px 36px;padding:22px 0;border-top:2px solid #2a141422}
+.path time{font-weight:700;color:#93220f}.path small{display:block;font-size:16px;color:var(--soft)}
+@media(max-width:860px){.path li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="journey"><h2><span lang="ar">رحلتي حتى الآن</span><span lang="en">My journey so far</span></h2>
+<ol class="path">
+<li><time><span lang="ar">منذ نوفمبر 2026</span><span lang="en">Since November 2026</span></time><h3><span lang="ar">عُمان لتربية الأحياء المائية</span><span lang="en">Oman Aquaculture</span><small><span lang="ar">المبيعات والتواصل الاجتماعي</span><span lang="en">Sales and social media associate</span></small></h3><p><span lang="ar">أسجل المبيعات والمخزون، وأدير الحسابات والمحتوى، وبنيت نظامًا لتحليل المبيعات.</span><span lang="en">I record sales and stock, run the accounts and content, and built a sales analysis system.</span></p></li>
+<li><time><span lang="ar">أغسطس 2026</span><span lang="en">August 2026</span></time><h3><span lang="ar">ميناء صلالة</span><span lang="en">Port of Salalah</span><small><span lang="ar">تحليل بيانات عمليات محطة الحاويات</span><span lang="en">Data analysis, container terminal operations</span></small></h3><p><span lang="ar">أتمتت أرشفة بيانات الساحة وبنيت لوحتها كاملة.</span><span lang="en">I automated the yard data archive and built its full dashboard.</span></p></li>
+<li><time><span lang="ar">مايو – نوفمبر 2026</span><span lang="en">May – November 2026</span></time><h3><span lang="ar">نماء لخدمات ظفار</span><span lang="en">Nama Dhofar Services</span><small><span lang="ar">متدربة بيانات وتقارير</span><span lang="en">Data and reporting trainee</span></small></h3><p><span lang="ar">لوحات مؤشرات شهرية، وتحليل للإنفاق على المؤسسات الصغيرة والمتوسطة، ودراسة جدوى أولية لدائرة القيمة المحلية المضافة.</span><span lang="en">Monthly KPI dashboards, an SME spend analysis, and a pre-feasibility study for the In-Country Value department.</span></p></li>
+<li><time><span lang="ar">يناير – مارس 2026</span><span lang="en">January – March 2026</span></time><h3><span lang="ar">نماء لخدمات ظفار</span><span lang="en">Nama Dhofar Services</span><small><span lang="ar">متدربة تطوير تطبيقات ويب</span><span lang="en">Web application developer intern</span></small></h3><p><span lang="ar">منصة «دعم»، ولوحة المدير المالي، وتصميم التقرير السنوي.</span><span lang="en">The Daam platform, the CFO dashboard and the annual report design.</span></p></li>
+<li><time><span lang="ar">أكتوبر 2025 – مارس 2026</span><span lang="en">October 2025 – March 2026</span></time><h3><span lang="ar">البرنامج الوطني «مكين»</span><span lang="en">Makeen National Program</span><small><span lang="ar">تطوير تطبيقات الويب، Code Academy</span><span lang="en">Web application development, Code Academy</span></small></h3><p><span lang="ar">أكثر من 5 تطبيقات كاملة بـ ASP.NET Core وLaravel وReact وAngular.</span><span lang="en">More than five full-stack applications with ASP.NET Core, Laravel, React and Angular.</span></p></li>
+<li><time><span lang="ar">فبراير – أبريل 2025</span><span lang="en">February – April 2025</span></time><h3><span lang="ar">المديرية العامة للطرق والنقل البري</span><span lang="en">DG of Roads and Land Transport</span><small><span lang="ar">متدربة تقنية معلومات، 300 ساعة</span><span lang="en">IT trainee, 300 hours</span></small></h3><p><span lang="ar">دعم المستخدمين، وإعداد الأجهزة والشبكة والصلاحيات.</span><span lang="en">User support, device and network setup, and access permissions.</span></p></li>
+<li><time><span lang="ar">2019 – 2025</span><span lang="en">2019 – 2025</span></time><h3><span lang="ar">جامعة التقنية والعلوم التطبيقية</span><span lang="en">University of Technology and Applied Sciences</span><small><span lang="ar">بكالوريوس نظم المعلومات، ظفار</span><span lang="en">BSc Information Systems, Dhofar</span></small></h3><p><span lang="ar">ترأست لجنة الخدمات الطلابية في المجلس الاستشاري الطلابي، وكنت أمينة سر نادي الابتكار وريادة الأعمال.</span><span lang="en">I was President of Student Services on the Student Advisory Council and Secretary of the Innovation and Entrepreneurship Club.</span></p></li>
+</ol></section>
+
+<style>
+.camp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,6vw,88px);align-items:center}
+.bar{margin-top:18px}.bar div{display:flex;align-items:center;gap:18px;margin-top:4px}.bar i{height:64px;border-radius:4px;background:#8b5a52}.bar b{font-size:42px;line-height:1;font-weight:800}
+@media(max-width:860px){.camp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="deep camp"><div><h2><span lang="ar">ومن متدربة إلى مدربة</span><span lang="en">And from trainee to trainer</span></h2><p class="lead"><span lang="ar">في ديسمبر 2026 قدّمت معسكر تحليل البيانات عبر Power BI في مركز الشباب بصلالة: 4 أيام، و69 شريحة، ودليل تدريبي أعددته من 18 صفحة.</span><span lang="en">In December 2026 I taught a Power BI data analysis bootcamp at the Youth Center in Salalah: four days, 69 slides and an 18-page guide I wrote.</span></p></div>
+<div><h3><span lang="ar">متوسط درجات المتدربين</span><span lang="en">Average trainee score</span></h3><div class="bar"><span lang="ar">قبل المعسكر</span><span lang="en">Before</span><div><i style="width:39%"></i><b>39%</b></div></div><div class="bar"><span lang="ar">بعد المعسكر</span><span lang="en">After</span><div><i style="width:61%;background:var(--copper)"></i><b>61%</b></div></div></div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,88px);margin-top:36px}
+.sk dl{margin:0}.sk dt{font-weight:700;font-size:19px;margin-top:20px}.sk dt:first-child{margin-top:12px}.sk dd{margin:0}
+.sk h3{font-size:26px}
+@media(max-width:700px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sage" id="skills"><h2><span lang="ar">ما أتقنه وما تعلمته</span><span lang="en">Skills and learning</span></h2><div class="sk"><div><h3><span lang="ar">الأدوات</span><span lang="en">Tools</span></h3><dl>
+<dt><span lang="ar">تحليل البيانات</span><span lang="en">Data analysis</span></dt><dd>Power BI, DAX, Excel, SQL Server, Python, R</dd>
+<dt><span lang="ar">تطوير الويب</span><span lang="en">Web development</span></dt><dd>ASP.NET Core, Entity Framework, Laravel, React, Angular</dd>
+<dt><span lang="ar">التصميم</span><span lang="en">Design</span></dt><dd><span lang="ar">Figma، والهويات البصرية، والتقارير، ومحتوى التواصل الاجتماعي</span><span lang="en">Figma, visual identity, reports, social media content</span></dd>
+<dt><span lang="ar">بيئة العمل</span><span lang="en">Workflow</span></dt><dd>Docker, Git, GitHub</dd></dl></div>
+<div><h3><span lang="ar">الشهادات</span><span lang="en">Certificates</span></h3><dl>
+<dt>Harvard</dt><dd>CS50’s Introduction to AI with Python, CS50R</dd>
+<dt>IBM</dt><dd>Data Analysis Using Python, Machine Learning for Data Science Projects, AI Literacy</dd>
+<dt>Pearson</dt><dd>IT Specialist, Data Analytics</dd>
+<dt>Google</dt><dd>Google Analytics Certification</dd>
+<dt>WorldQuant University</dt><dd><span lang="ar">شهادة الدراسات العليا في أساسيات الذكاء الاصطناعي التطبيقي، قيد الدراسة</span><span lang="en">Graduate Certificate in Applied AI Fundamentals, in progress</span></dd></dl></div></div></section>
+
+<style>
+footer{background:radial-gradient(80% 140% at 0 100%,#3a0303,transparent 70%),var(--red);color:#fff}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:36px}
+.links a{display:block;font-weight:700;font-size:19px;padding-block:6px;overflow-wrap:anywhere}.links bdi{direction:ltr}
+footer>img{margin-top:64px;height:54px}
+@media(max-width:860px){.links{grid-template-columns:minmax(0,1fr)}}
+dialog{border:0;padding:0;background:none;max-width:none;max-height:none;margin:auto;color:#fff;text-align:center}
+dialog::backdrop{background:#1a0102ed}dialog img{max-width:92vw;max-height:80dvh;margin:auto;border-radius:4px}
+.dl{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:12px}
+.dl p{flex:0 1 auto;padding-inline:12px}.dl button{min-height:44px;padding:0 18px;border:0;border-radius:6px;background:#fff;color:var(--red);font-weight:700}
+</style>
+<footer id="contact"><h2><span lang="ar">يسعدني أن نتحدث</span><span lang="en">I’d be glad to talk</span></h2><p class="lead"><span lang="ar">مقيمة في ظفار، سلطنة عُمان، وأعمل بالعربية والإنجليزية.</span><span lang="en">Based in Dhofar, Oman. I work in Arabic and English.</span></p>
+<div class="links"><p><span lang="ar">البريد الإلكتروني</span><span lang="en">Email</span><a href="mailto:rayaalamri90@gmail.com"><bdi>rayaalamri90@gmail.com</bdi></a></p><p><span lang="ar">لينكدإن</span><span lang="en">LinkedIn</span><a href="https://www.linkedin.com/in/raya-al-amri-102675347"><bdi>linkedin.com/in/raya-al-amri-102675347</bdi></a></p><p>GitHub<a href="https://github.com/raya19998333"><bdi>github.com/raya19998333</bdi></a></p></div>
+<img src="img/raya.png" alt="RAYA" width="152" height="54"></footer>
+
+<dialog id="box" aria-label="Preview"><img alt=""><div class="dl"><button type="button" data-d="-1"><span lang="ar">السابق</span><span lang="en">Previous</span></button><p></p><button type="button" data-d="1"><span lang="ar">التالي</span><span lang="en">Next</span></button><button type="button" data-d="0"><span lang="ar">إغلاق</span><span lang="en">Close</span></button></div></dialog>
+<script>
+{
+const root=document.documentElement;
+const setLang=l=>{root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch{}};
+try{if(localStorage.getItem('lang')==='en')setLang('en')}catch{}
+document.getElementById('lang').onclick=()=>setLang(root.lang==='ar'?'en':'ar');
+
+// Container yard illustration
+const C=['#5e0505','#c9764f','#6f938a','#f4efec','#8a1a12','#3f5f58'];
+const hs=[4,5,3,5,4,2,4,5,3,4],w=96,h=38;let s='<rect width="1240" height="400" fill="#e9f0ed"/><circle cx="1010" cy="120" r="64" fill="#f3c9ae"/><g class="c" fill="#fff"><rect x="180" y="104" width="150" height="22" rx="11"/><rect x="214" y="88" width="76" height="30" rx="15"/><rect x="760" y="132" width="120" height="18" rx="9"/><rect x="786" y="119" width="60" height="24" rx="12"/></g><path d="M0 262 Q180 170 330 236 T640 214 T960 232 T1240 188 V400 H0Z" fill="#b3c7c0"/><path d="M0 300 Q300 236 620 282 T1240 256 V400 H0Z" fill="#94aea6"/><rect y="352" width="1240" height="48" fill="#2d0203"/>';
+hs.forEach((n,i)=>{const x=126+i*(w+4);s+=`<g class="s" style="--w:${i*.07}s">`;for(let k=0;k<n;k++){const y=352-(k+1)*h,c=C[(i*3+k*2+(i>4))%6];s+=`<rect x="${x}" y="${y}" width="${w}" height="${h-2}" fill="${c}"/><rect x="${x}" y="${y+h-9}" width="${w}" height="7" fill="#0003"/>`;for(let j=1;j<11;j++)s+=`<rect x="${x+j*8.6}" y="${y+5}" width="2.4" height="${h-15}" fill="#0002"/>`;}s+='</g>'});
+s+='<g fill="#2d0203"><rect x="82" y="64" width="16" height="288"/><rect x="1150" y="64" width="16" height="288"/><rect x="56" y="48" width="1136" height="20"/><rect x="60" y="342" width="60" height="12"/><rect x="1128" y="342" width="60" height="12"/></g><path d="M98 120 L150 68 M1150 120 L1098 68" stroke="#2d0203" stroke-width="8"/><clipPath id="cp"><rect x="0" y="78" width="1240" height="322"/></clipPath><g class="t"><g clip-path="url(#cp)"><g class="h"><path d="M644 -80V132M690 -80V132" stroke="#2d0203" stroke-width="3"/><rect x="618" y="130" width="96" height="8" fill="#2d0203"/><rect x="618" y="138" width="96" height="36" fill="#c9764f"/>';
+for(let j=1;j<11;j++)s+=`<rect x="${618+j*8.6}" y="143" width="2.4" height="24" fill="#0002"/>`;
+s+='</g></g><rect x="622" y="38" width="88" height="40" rx="3" fill="#8a1a12"/><rect x="706" y="78" width="34" height="34" rx="3" fill="#8a1a12"/><rect x="712" y="84" width="22" height="16" fill="#e9f0ed"/></g>';
+document.getElementById('yard').innerHTML=s;
+
+// Movement: skipped when the device asks for reduced motion
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const prog=()=>document.getElementById('bar').style.setProperty('--p',scrollY/Math.max(1,root.scrollHeight-innerHeight));
+addEventListener('scroll',prog,{passive:true});prog();
+const links=[...document.querySelectorAll('nav a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});
+links.forEach(a=>spy.observe(document.querySelector(a.hash)));
+if(!still){
+  const count=b=>{const t=b.textContent,n=parseFloat(t.replace('+','')),d=t.includes('.')?2:0,p=t[0]==='+'?'+':'',t0=performance.now();
+    const step=now=>{const k=Math.min(1,(now-t0)/1400);b.textContent=k<1?p+(n*(1-(1-k)**3)).toFixed(d):t;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+  document.querySelectorAll('.nums b').forEach(count);
+  const sel='h2,.yard,.flow,.proj li,.sites>div,.more,figure,.logos img,.path li,.bar,.sk dl,.links p,.pass .lead';
+  const enter=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');enter.unobserve(e.target)}}),{rootMargin:'0px 0px -6%'});
+  document.querySelectorAll(sel).forEach(e=>{if(e.getBoundingClientRect().top<innerHeight)return;const i=[...e.parentNode.children].indexOf(e);e.classList.add('mv','pre');if(!e.matches('h2'))e.style.setProperty('--w',Math.min(i,5)*.09+'s');enter.observe(e)});
+  const wall=document.querySelector('.wall'),hero=document.querySelector('.hero');
+  if(matchMedia('(hover:hover)').matches){
+    hero.onpointermove=e=>{const r=hero.getBoundingClientRect();wall.style.setProperty('--mx',(e.clientX-r.left)/r.width-.5);wall.style.setProperty('--my',(e.clientY-r.top)/r.height-.5)};
+    document.querySelectorAll('.shot,.win').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${x*9}deg) rotateX(${-y*9}deg)`};c.onpointerleave=()=>c.style.transform=''});
+  }
+}
+
+// Gallery preview
+const box=document.getElementById('box'),shots=[...document.querySelectorAll('.shot')];let at=0;
+const show=i=>{at=(i+shots.length)%shots.length;const m=shots[at].querySelector('img'),b=box.querySelector('img');b.src=m.src;b.alt=m.alt;box.querySelector('p').textContent=shots[at].dataset[root.lang]};
+shots.forEach((b,i)=>b.onclick=()=>{show(i);box.showModal()});
+box.onclick=e=>{const d=e.target.closest('button')?.dataset.d;if(d==='0'||e.target===box)box.close();else if(d)show(at+ +d)};
+box.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k)show(at+k*(root.dir==='rtl'?-1:1))};
+}
+</script></body></html>
